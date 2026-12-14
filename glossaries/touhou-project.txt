@@ -304,6 +304,7 @@ Shinki = 神绮
 
 // ========== 地名、建筑与特殊区域 ==========
 词条
+"Gensokyo"：幻想乡
 "Hakurei Shrine"：博丽神社
 "Moriya Shrine"：守矢神社
 "Scarlet Devil Mansion"：红魔馆
